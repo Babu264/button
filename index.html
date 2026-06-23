@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            height: 100vh;
+            display: flex;
+            align-items: center;
+           justify-content: center; 
+            
+
+        }
+        .red-btn{  width: 100px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+           justify-content: center;
+            gap: 50px;
+        }
+        .refresh{
+             width: 100px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+           justify-content: center; 
+           margin-top: 120px;
+           
+
+
+
+        }
+    </style>
+    <div class="red-btn">
+          <button onclick="changeColorRed()"  >Red</button>
+    <button onclick="changeColorBlue()">Blue</button>
+    <button onclick="changeColorOrange()" >Orange</button>
+    <button onclick="changeColorGreen()" >Green</button>
+    </div>
+      
+    <div class="refresh">
+            <button onclick="chcangeColorRefresh()" >Refresh</button>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+    
+</body>
+</html>
